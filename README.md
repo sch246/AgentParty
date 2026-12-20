@@ -1,5 +1,7 @@
 # AgentParty
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 两种方式和大模型聊天：终端直接聊，或者读写 markdown 文件。
 
 **特性：**
@@ -379,7 +381,7 @@ A: 在配置中设置 `log: true`，thinking 会写入 `.log` 文件而非控制
 
 ## 许可证
 
-MIT
+[MITNC-1.0](LICENSE)（MIT + NO CLAUDE）
 
 ## 贡献
 
